@@ -1,6 +1,6 @@
 # Welcome to the Curricula UI Style Guide!
 
-*A mostly rational approach to JavaScript*
+*A mostly rational approach to JavaScript, adapted from the Airbnb React/JSX Style Guide*
 
 > **Note**: this guide assumes you are using [Sonar](https://www.sonarlint.org/). 
 
