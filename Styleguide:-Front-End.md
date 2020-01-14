@@ -3212,7 +3212,7 @@
     ```
 
   <a name="naming--PascalCase"></a><a name="22.3"></a>
-  - [23.3](#naming--PascalCase) Use PascalCase only when naming constructors or classes. 
+  - [23.3](#naming--PascalCase) Use PascalCase only when naming constructors, components or classes. 
 
     ```javascript
     // bad
@@ -3285,7 +3285,7 @@
     ```
 
   <a name="naming--filename-matches-export"></a><a name="22.6"></a>
-  - [23.6](#naming--filename-matches-export) A base filename should exactly match the name of its default export.
+  - [23.6](#naming--filename-matches-export) A base filename should exactly match the name of its default export. It should also be lowercase and shish-kabob case. 
 
     ```javascript
     // file 1 contents
@@ -3332,7 +3332,7 @@
     ```
 
   <a name="naming--PascalCase-singleton"></a><a name="22.8"></a>
-  - [23.8](#naming--PascalCase-singleton) Use PascalCase when you export a constructor / class / singleton / function library / bare object.
+  - [23.8](#naming--PascalCase-singleton) Use PascalCase when you export a component / constructor / class / singleton / function library / bare object.
 
     ```javascript
     const AirbnbStyleGuide = {
@@ -3654,14 +3654,3 @@ The above copyright notice and this permission notice shall be
 included in all copies or substantial portions of the Software.
 
 **[⬆ back to top](#table-of-contents)**
-
-# };
-
-**Folder Names, Reducers, Models, Action Mappers and Remote**
-
-These resources are shish-kabob case. If a second word is needed, the words are divided with a hyphen. eg. action-mappers, components
-
-**Component Names**
-
-Components are PascalCase. The first word is capitalized. If a second word is needed, it is added as a capitalized tail to the remainder of the filename. eg. ExampleComponent.tsx.
-
