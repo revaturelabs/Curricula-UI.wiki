@@ -1,6 +1,6 @@
 # Welcome to the Curricula UI wiki!
 
-## Curricula API Documentation
+## Curricula API Documentation 📑 
 
 This is a living document.
 For, recent versions of the Curricula API please checkout @latest from the repository.
@@ -26,6 +26,25 @@ For, recent versions of the Curricula API please checkout @latest from the repos
 | -------------   | -------------    |  
 | [Category](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/models/category.ts)      | to create a category for a Curriculum |  
 
+### *Curriculum*
+
+| Model           | Purpose          |  
+| -------------   | -------------    |  
+| [Curriculum](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/models/curriculum.ts)      | to create a Curriculum |  
+
+### *Skill*
+
+| Model           | Purpose          |  
+| -------------   | -------------    |  
+| [Skill](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/models/skill.ts)      | to create skills for a Curriculum |  
+
+### *Visualization*
+
+| Model           | Purpose          |  
+| -------------   | -------------    |  
+| [Visualization](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/models/visualization.ts)      | to view and render a visualization for a generated *Curricula* |  
+
+---
 
 ## API Component Methods
 
@@ -34,8 +53,22 @@ File: *curricula-category.ts*
 
 | Methods                                                              | Model           | Purpose                                                            |  
 | -------------                                                        | -------------   | -------------                                                      |  
-| [apiGetAllCategories()](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/remote/curricula-category.ts)                  | [Category](#category)      | to create a category for a Curriculum |  
-| [apiSaveOneCategory(categoryToCreate: Category)](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/remote/curricula-category.ts)                  | [Category](#category)      | to create a category for a Curriculum | 
+| [apiGetAllCategories()](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/remote/curricula-category.ts)                  | [Category](#category)      | to get all categories |  
+| [apiSaveOneCategory(categoryToCreate: Category)](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/remote/curricula-category.ts)                  | [Category](#category)      | to create a category for a Curriculum |  
+
+### curricula-curriculum
+File: *curricula-curriculum.ts*
+
+| Methods                                                              | Model           | Purpose                                                            |  
+| -------------                                                        | -------------   | -------------                                                      |  
+| [apiGetAllCurricula()](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/remote/curricula-curriculum.ts)                  | [Curriculum](#curriculum)      | to get all *curricula* |  
+
+### curricula-skills-api
+File: *curricula-skills-api.ts*
+
+| Methods                                                              | Model           | Purpose                                                            |  
+| -------------                                                        | -------------   | -------------                                                      |  
+ 
  
 
 
