@@ -51,3 +51,9 @@ npm start
 ```
 
 Happy Curricula-ing! :bookmark_tabs: :open_file_folder: :ledger:
+
+---
+
+## API Documentation
+
+Checkout the [API Documentation](https://github.com/revaturelabs/Curricula-UI/wiki/Styleguide:-API-Documentation)
