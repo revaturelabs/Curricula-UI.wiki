@@ -1,6 +1,6 @@
 # Welcome to the Curricula UI wiki!
 
-## Curricula API Documentation 📑 
+## Curricula UI Documentation 📑 
 
 This is a living document.
 For, recent versions of the Curricula API please checkout @latest from the repository.
@@ -18,7 +18,7 @@ For, recent versions of the Curricula API please checkout @latest from the repos
 
 ---
 
-## API Component Models
+## Component Models
 
 ### *Category*
 
@@ -46,7 +46,7 @@ For, recent versions of the Curricula API please checkout @latest from the repos
 
 ---
 
-## API Component Methods
+## UI Component Methods
 
 ### curricula-category
 File: *curricula-category.ts*
