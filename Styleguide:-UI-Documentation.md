@@ -44,6 +44,7 @@ For, recent versions of the Curricula API please checkout @latest from the repos
 | -------------   | -------------    |  
 | [Visualization](https://raw.githubusercontent.com/revaturelabs/Curricula-UI/dev/src/models/visualization.ts)      | to view and render a visualization for a generated *Curricula* |  
 
+[Top 🔼 ](#curricula-ui-documentation-)
 ---
 
 ## UI Component Methods
@@ -68,13 +69,8 @@ File: *curricula-skills-api.ts*
 
 | Methods                                                              | Model           | Purpose                                                            |  
 | -------------                                                        | -------------   | -------------                                                      |  
- 
- 
 
-
-
-
-
-
-
+[Top 🔼 ](#curricula-ui-documentation-)
+---
+  
 ### Curricula API Methods
