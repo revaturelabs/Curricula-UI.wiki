@@ -54,6 +54,6 @@ Happy Curricula-ing! :bookmark_tabs: :open_file_folder: :ledger:
 
 ---
 
-## API Documentation
+## UI Documentation
 
-Checkout the [API Documentation](https://github.com/revaturelabs/Curricula-UI/wiki/Styleguide:-API-Documentation)
+Checkout the [UI Documentation](https://github.com/revaturelabs/Curricula-UI/wiki/Styleguide:-API-Documentation)
